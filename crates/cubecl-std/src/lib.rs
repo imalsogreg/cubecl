@@ -12,6 +12,9 @@ pub use swizzle::*;
 mod trigonometry;
 pub use trigonometry::*;
 
+/// Fast Fourier Transform (FFT) operations.
+pub mod fft;
+
 mod option;
 pub use option::*;
 

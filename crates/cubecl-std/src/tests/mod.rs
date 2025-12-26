@@ -1,4 +1,5 @@
 pub mod event;
+pub mod fft;
 pub mod reinterpret_slice;
 pub mod tensor;
 pub mod trigonometry;
@@ -14,6 +15,7 @@ macro_rules! testgen {
             cubecl_std::testgen_reinterpret_slice!();
             cubecl_std::testgen_trigonometry!();
             cubecl_std::testgen_event!();
+            cubecl_std::testgen_fft!();
         }
     };
 }
